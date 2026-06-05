@@ -1,0 +1,507 @@
+[
+    {
+        "id": "28807f6efbdbe48c",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "ad1c81d70e9b1d7b",
+        "type": "tab",
+        "label": "Flow 2",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "3e69cd4c8158e6b6",
+        "type": "ui_tab",
+        "name": "Home",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "1992c750f6c8374a",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "8d4c80d7c22325df",
+        "type": "ui_group",
+        "name": "control led",
+        "tab": "3e69cd4c8158e6b6",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "2ae21e5f14b546b8",
+        "type": "mqtt-broker",
+        "name": "BROKER NUEVO",
+        "broker": "thingsboard.cloud",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "7ec8f53d17d3b597",
+        "type": "ui_tab",
+        "name": "Home",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "44e02117e32bd315",
+        "type": "ui_group",
+        "name": "INVERNADERO",
+        "tab": "7ec8f53d17d3b597",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "81986f19a7f2198c",
+        "type": "mqtt-broker",
+        "name": "ThingsBoard",
+        "broker": "thingsboard.cloud",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "91ad4ecb3646ad4e",
+        "type": "ui_switch",
+        "z": "28807f6efbdbe48c",
+        "name": "",
+        "label": "LED",
+        "tooltip": "",
+        "group": "8d4c80d7c22325df",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "decouple": "false",
+        "topic": "topic",
+        "topicType": "msg",
+        "style": "",
+        "onvalue": "ON",
+        "onvalueType": "str",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "OFF",
+        "offvalueType": "str",
+        "officon": "",
+        "offcolor": "",
+        "animate": false,
+        "className": "",
+        "x": 350,
+        "y": 200,
+        "wires": [
+            [
+                "233c9da42fd7f70d"
+            ]
+        ]
+    },
+    {
+        "id": "233c9da42fd7f70d",
+        "type": "mqtt out",
+        "z": "28807f6efbdbe48c",
+        "name": "",
+        "topic": "led/Jrcell",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "2ae21e5f14b546b8",
+        "x": 620,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "966d206e161ba39b",
+        "type": "inject",
+        "z": "28807f6efbdbe48c",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "5",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 450,
+        "y": 300,
+        "wires": [
+            [
+                "38d7a85fa7673eaf"
+            ]
+        ]
+    },
+    {
+        "id": "38d7a85fa7673eaf",
+        "type": "function",
+        "z": "28807f6efbdbe48c",
+        "name": "function 1",
+        "func": "// Lista de empleados de la planta y usuarios desconocidos (Intrusos)\nconst usuarios = [\"Juan Calderon\", \"Ana Martinez\", \"Carlos Loor\", \"Desconocido (ID Invalido)\"];\nconst estados = [\"Autorizado\", \"Autorizado\", \"Denegado\", \"Denegado\"];\nconst ids = [\"99A23F\", \"88B12C\", \"77C34D\", \"000000\"];\n\n// Seleccionar un usuario al azar en cada pulso de tiempo\nlet i = Math.floor(Math.random() * usuarios.length);\n\n// Formatear el Payload exactamente como lo pide ThingsBoard\nmsg.payload = {\n    tarjetaID: ids[i],\n    usuario: usuarios[i],\n    estado: estados[i],\n    alarmaIntrusion: ids[i] === \"000000\" ? 1 : 0\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 500,
+        "y": 360,
+        "wires": [
+            [
+                "1b49b4f03709548c"
+            ]
+        ]
+    },
+    {
+        "id": "53e06c6cf871a097",
+        "type": "mqtt out",
+        "z": "28807f6efbdbe48c",
+        "name": "",
+        "topic": "v1/devices/me/telemetry",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "81986f19a7f2198c",
+        "x": 670,
+        "y": 500,
+        "wires": []
+    },
+    {
+        "id": "1b49b4f03709548c",
+        "type": "json",
+        "z": "28807f6efbdbe48c",
+        "name": "",
+        "property": "payload",
+        "action": "",
+        "pretty": false,
+        "x": 550,
+        "y": 420,
+        "wires": [
+            [
+                "53e06c6cf871a097"
+            ]
+        ]
+    },
+    {
+        "id": "7a1aa5ccec6de8ce",
+        "type": "ui_switch",
+        "z": "ad1c81d70e9b1d7b",
+        "name": "",
+        "label": "PARO",
+        "tooltip": "",
+        "group": "44e02117e32bd315",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "decouple": "false",
+        "topic": "topic_paro",
+        "topicType": "msg",
+        "style": "",
+        "onvalue": "ON",
+        "onvalueType": "str",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "OFF",
+        "offvalueType": "str",
+        "officon": "",
+        "offcolor": "",
+        "animate": false,
+        "className": "",
+        "x": 290,
+        "y": 140,
+        "wires": [
+            [
+                "c143fdae0d9af4fa"
+            ]
+        ]
+    },
+    {
+        "id": "c143fdae0d9af4fa",
+        "type": "mqtt out",
+        "z": "ad1c81d70e9b1d7b",
+        "name": "",
+        "topic": "Jrcell/paro",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "2ae21e5f14b546b8",
+        "x": 650,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "ea5f2d65fdcaf76d",
+        "type": "mqtt in",
+        "z": "ad1c81d70e9b1d7b",
+        "name": "",
+        "topic": "Juan_29temp",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "2ae21e5f14b546b8",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 310,
+        "y": 220,
+        "wires": [
+            [
+                "d9e4562f6abbd809"
+            ]
+        ]
+    },
+    {
+        "id": "d9e4562f6abbd809",
+        "type": "ui_gauge",
+        "z": "ad1c81d70e9b1d7b",
+        "name": "TEMPERATURA",
+        "group": "44e02117e32bd315",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "gtype": "donut",
+        "title": "TEMPERATURA",
+        "label": "°C",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "100",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "20",
+        "seg2": "30",
+        "diff": false,
+        "className": "",
+        "x": 670,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "de5a94f9d806b8de",
+        "type": "ui_gauge",
+        "z": "ad1c81d70e9b1d7b",
+        "name": "",
+        "group": "44e02117e32bd315",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "HUMEDAD",
+        "label": "%",
+        "format": "{{value}}",
+        "min": "100",
+        "max": 10,
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "60",
+        "seg2": "40",
+        "diff": false,
+        "className": "",
+        "x": 650,
+        "y": 300,
+        "wires": []
+    },
+    {
+        "id": "249706911fd27673",
+        "type": "mqtt in",
+        "z": "ad1c81d70e9b1d7b",
+        "name": "",
+        "topic": "Juan_29hum",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "2ae21e5f14b546b8",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 310,
+        "y": 300,
+        "wires": [
+            [
+                "de5a94f9d806b8de"
+            ]
+        ]
+    },
+    {
+        "id": "1debac5b5661828b",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6"
+        }
+    }
+]
