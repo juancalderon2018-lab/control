@@ -1,0 +1,361 @@
+Timestamp;alarmaIntrusion;estado;tarjetaID;usuario
+2026-06-05 09:28:30;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:28:35;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:28:40;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:29:00;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:29:05;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:29:10;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:29:30;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:29:35;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:29:40;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:30:00;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:30:05;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:30:10;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:30:30;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:30:35;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:30:40;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:31:00;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:31:05;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:31:10;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:31:30;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:31:35;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:31:40;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:32:00;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:32:05;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:32:10;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:32:30;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:32:35;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:32:40;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:32:45;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:33:05;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:33:10;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:33:15;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:33:35;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:33:40;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:33:45;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:34:05;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:34:10;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:34:15;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:34:35;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:34:40;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:34:45;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:35:05;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:35:10;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:35:15;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:35:35;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:35:40;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:35:45;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:36:05;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:36:10;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:36:15;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:36:35;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:36:40;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:36:45;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:37:10;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:37:15;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:37:20;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:37:40;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:37:45;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:37:50;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:38:10;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:38:15;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:38:20;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:38:41;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:38:46;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:38:51;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:39:11;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:39:16;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:39:21;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:39:41;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:39:46;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:39:51;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:40:11;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:40:16;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:40:21;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:40:41;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:40:46;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:40:51;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:41:11;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:41:16;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:41:21;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:41:41;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:41:46;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:41:51;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:42:16;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:42:21;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:42:26;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:42:46;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:42:51;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:42:56;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:43:16;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:43:21;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:43:26;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:43:46;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:43:51;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:43:56;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:44:16;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:44:21;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:44:26;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:44:46;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:44:51;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:44:56;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:45:16;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:45:21;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:45:26;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:45:46;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:45:51;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:45:56;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:46:16;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:46:21;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:46:26;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:46:51;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:46:56;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:47:01;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:47:21;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:47:26;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:47:31;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:47:51;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:47:56;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:48:01;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:48:22;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:48:27;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:48:32;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:48:52;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:48:57;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:49:02;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:49:22;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:49:27;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:49:32;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:49:52;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:49:57;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:50:02;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:50:22;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:50:27;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:50:32;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:50:52;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:50:57;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:51:02;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:51:27;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:51:32;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:51:37;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:51:57;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:52:02;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:52:07;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:52:27;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:52:32;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:52:37;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:52:57;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:53:02;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:53:07;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:53:27;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:53:32;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:53:37;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:53:57;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:54:02;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:54:07;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:54:27;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:54:32;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:54:37;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:54:57;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:55:02;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:55:07;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:55:27;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:55:32;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:55:37;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:55:42;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:56:02;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:56:07;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:56:12;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:56:32;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:56:37;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:56:42;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:57:02;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:57:07;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:57:12;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:57:32;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:57:37;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:57:42;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:58:02;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:58:07;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:58:12;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:58:32;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:58:37;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:58:42;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:59:02;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 09:59:07;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 09:59:12;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 09:59:33;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:59:38;0;Denegado;77C34D;Carlos Loor
+2026-06-05 09:59:43;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:00:03;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:00:08;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:00:13;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:00:18;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:00:38;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:00:43;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:00:48;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:01:08;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:01:13;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:01:18;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:01:38;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:01:43;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:01:48;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:02:08;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:02:13;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:02:18;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:02:38;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:02:43;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:02:48;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:03:08;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:03:13;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:03:18;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:03:38;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:03:43;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:03:48;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:04:08;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:04:13;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:04:18;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:04:38;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:04:43;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:04:48;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:05:13;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:05:18;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:05:23;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:05:43;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:05:48;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:05:53;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:06:13;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:06:18;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:06:23;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:06:43;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:06:48;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:06:53;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:07:13;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:07:18;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:07:23;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:07:43;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:07:48;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:07:53;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:08:13;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:08:18;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:08:23;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:08:43;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:08:48;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:08:53;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:09:13;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:09:18;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:09:23;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:09:43;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:09:48;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:09:53;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:09:58;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:10:19;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:10:24;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:10:29;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:10:49;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:10:54;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:10:59;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:11:19;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:11:24;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:11:29;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:11:49;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:11:54;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:11:59;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:12:19;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:12:24;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:12:29;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:12:49;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:12:54;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:12:59;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:13:19;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:13:24;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:13:29;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:13:49;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:13:54;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:13:59;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:14:19;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:14:24;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:14:29;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:14:49;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:14:54;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:14:59;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:15:04;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:15:24;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:15:29;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:15:34;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:15:54;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:15:59;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:16:04;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:16:24;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:16:29;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:16:34;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:16:54;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:16:59;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:17:04;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:17:24;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:17:29;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:17:34;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:17:54;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:17:59;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:18:04;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:18:24;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:18:29;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:18:34;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:18:54;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:18:59;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:19:04;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:19:24;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:19:29;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:19:34;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:19:59;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:20:04;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:20:09;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:20:29;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:20:34;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:20:39;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:21:00;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:21:05;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:21:10;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:21:30;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:21:35;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:21:40;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:22:00;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:22:05;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:22:10;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:22:30;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:22:35;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:22:40;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:23:00;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:23:05;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:23:10;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:23:30;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:23:35;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:23:40;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:24:00;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:24:05;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:24:10;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:24:30;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:24:35;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:24:40;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:24:45;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:25:05;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:25:10;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:25:15;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:25:35;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:25:40;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:25:45;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:26:05;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:26:10;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:26:15;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:26:35;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:26:40;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:26:45;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:27:05;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:27:10;1;Denegado;0;Desconocido (ID Invalido)
+2026-06-05 10:27:15;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:27:35;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:27:40;0;Autorizado;88B12C;Ana Martinez
+2026-06-05 10:27:45;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:28:05;0;Denegado;77C34D;Carlos Loor
+2026-06-05 10:28:10;0;Autorizado;99A23F;Juan Calderon
+2026-06-05 10:28:15;0;Denegado;77C34D;Carlos Loor
